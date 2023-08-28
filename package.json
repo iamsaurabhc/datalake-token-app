@@ -3,8 +3,8 @@
   "version": "1.0.1",
   "description": "Data Lake Token App",
   "scripts": {
-    "start": "GENERATE_SOURCEMAP=false react-app-rewired start",
-    "build": "GENERATE_SOURCEMAP=false react-app-rewired build",
+    "start": "node init && GENERATE_SOURCEMAP=false react-app-rewired start",
+    "build": "node init && GENERATE_SOURCEMAP=false react-app-rewired build",
     "test": "jest --setupFiles dotenv/config"
   },
   "dependencies": {
